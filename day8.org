@@ -117,7 +117,7 @@ little easier to read.
 ;; => \█
 #+end_src
 
-Each layer is comprised of a sequence of pixels. E.g.
+Each layer is composed of a sequence of pixels. E.g.
 
 #+begin_src clojure
 '((0 1
